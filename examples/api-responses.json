@@ -1,0 +1,112 @@
+{
+  "posts_api_response": {
+    "endpoint": "GET /directory/v3/posts",
+    "description": "Returns directory posts with pagination and filtering",
+    "example_url": "http://localhost/saqf/wp-json/directory/v3/posts",
+    "response": {
+      "total": 2,
+      "pages": 1,
+      "posts": [
+        {
+          "id": 21,
+          "title": "Bab Toma",
+          "content": "\n<p>Historical Place</p>\n",
+          "excerpt": "",
+          "date": "2025-11-28 12:41:53",
+          "author": "root",
+          "status": "publish",
+          "type": "directory_dir_ltg",
+          "slug": "bab-toma",
+          "featured_image": false,
+          "meta": {
+            "_drts_location_address": "",
+            "_custom_field_key": "field_69296978a058b"
+          },
+          "taxonomy_details": [
+            {
+              "term_id": 7,
+              "term_slug": "restaurants",
+              "term_title": "Restaurants",
+              "term_parent": 0,
+              "entity_term_content_count": 1,
+              "meta": [],
+              "link": "http://localhost/saqf/directory_dir_cat/restaurants/"
+            }
+          ],
+          "attachments": [],
+          "link": "http://localhost/saqf/directory_dir_ltg/bab-toma/"
+        },
+        {
+          "id": 15,
+          "title": "Spa Beauty Riyadh",
+          "content": "\n<p>Best spa in Riyadh</p>\n",
+          "excerpt": "",
+          "date": "2025-11-28 09:19:43",
+          "author": "root",
+          "status": "publish",
+          "type": "directory_dir_ltg",
+          "slug": "spa-beauty-riyadh",
+          "featured_image": "http://localhost/saqf/wp-content/uploads/2025/11/Screenshot-2024-04-08-162246.png",
+          "meta": {
+            "_thumbnail_id": "16",
+            "_drts_location_address": {
+              "display_address": "",
+              "latitude": "0",
+              "longitude": "0"
+            },
+            "_custom_field_key": "field_69296978a058b"
+          },
+          "taxonomy_details": [
+            {
+              "term_id": 6,
+              "term_slug": "hotels",
+              "term_title": "Hotels",
+              "term_parent": 0,
+              "entity_term_content_count": 1,
+              "meta": [],
+              "link": "http://localhost/saqf/directory_dir_cat/hotels/"
+            }
+          ],
+          "attachments": [
+            "http://localhost/saqf/wp-content/uploads/2025/11/Screenshot-2024-04-08-162246.png"
+          ],
+          "link": "http://localhost/saqf/directory_dir_ltg/spa-beauty-riyadh/"
+        }
+      ]
+    }
+  },
+  "taxonomy_api_response": {
+    "endpoint": "GET /directory/v3/taxonomy",
+    "description": "Returns all taxonomy terms with counts and metadata",
+    "example_url": "http://localhost/saqf/wp-json/directory/v3/taxonomy",
+    "response": [
+      {
+        "term_id": 8,
+        "term_slug": "clinics",
+        "term_title": "Clinics",
+        "term_parent": 0,
+        "entity_term_content_count": 0,
+        "meta": [],
+        "link": "http://localhost/saqf/directory_dir_cat/clinics/"
+      },
+      {
+        "term_id": 6,
+        "term_slug": "hotels",
+        "term_title": "Hotels",
+        "term_parent": 0,
+        "entity_term_content_count": 1,
+        "meta": [],
+        "link": "http://localhost/saqf/directory_dir_cat/hotels/"
+      },
+      {
+        "term_id": 7,
+        "term_slug": "restaurants",
+        "term_title": "Restaurants",
+        "term_parent": 0,
+        "entity_term_content_count": 1,
+        "meta": [],
+        "link": "http://localhost/saqf/directory_dir_cat/restaurants/"
+      }
+    ]
+  }
+}
